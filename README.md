@@ -1,5 +1,7 @@
 # Checkout Fácil Brasil para WooCommerce
 
+**Mais informações:** https://facilo.es/proyectos/checkout-facil-brasil/
+
 **O que é:** um plugin gratuito para WordPress que coloca CPF, CNPJ (inclusive o novo CNPJ alfanumérico), número e bairro no checkout do WooCommerce, em blocos e clássico, e confere cada documento enquanto o cliente digita.
 
 **Para quem é:** lojas WooCommerce que vendem para o Brasil, para pessoas físicas, empresas ou as duas, inclusive quem hoje usa o Brazilian Market on WooCommerce.
