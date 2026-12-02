@@ -10,7 +10,7 @@
 
 Ele não emite nota fiscal (NF-e) nem calcula impostos: coleta e valida os dados que seu plugin de NF-e e de pagamento já leem.
 
-**[Baixar checkout-facil-brasil.zip](https://github.com/Facilo-es/checkout-facil-brasil/releases/latest/download/checkout-facil-brasil.zip)** (versão mais recente) · Grátis, sem teste e sem nada bloqueado · [Leer en español](#en-español)
+**[Instalar pelo WordPress.org](https://wordpress.org/plugins/facilo-checkout-facil-brasil/)** (versão mais recente) · Grátis, sem teste e sem nada bloqueado · [Leer en español](#en-español)
 
 ## O que seu cliente vê
 
@@ -42,13 +42,12 @@ Ele não emite nota fiscal (NF-e) nem calcula impostos: coleta e valida os dados
 
 ## Baixar e instalar
 
-1. Baixe **[checkout-facil-brasil.zip](https://github.com/Facilo-es/checkout-facil-brasil/releases/latest/download/checkout-facil-brasil.zip)** (versão mais recente).
-2. No WordPress, vá em **Plugins → Adicionar novo → Enviar plugin**, escolha o zip e ative. O WooCommerce precisa estar ativo.
-3. Abra **WooCommerce → Checkout Fácil Brasil**, siga os três passos (quem compra, quais campos, pronto) e faça um pedido de teste.
+1. No WordPress, vá em **Plugins → Adicionar novo**, busque **Facilo Checkout Fácil Brasil** e clique em **Instalar agora** e depois em **Ativar**. O WooCommerce precisa estar ativo. (Ou baixe o [zip do WordPress.org](https://downloads.wordpress.org/plugin/facilo-checkout-facil-brasil.zip) e envie em **Plugins → Adicionar novo → Enviar plugin**.)
+2. Abra **WooCommerce → Checkout Fácil Brasil**, siga os três passos (quem compra, quais campos, pronto) e faça um pedido de teste.
 
 Se o Brazilian Market on WooCommerce estiver ativo, as configurações dele são importadas e um aviso oferece desativá-lo. Nossos campos aparecem quando o plugin antigo é desligado, para nada aparecer em dobro.
 
-**Atualizações:** o plugin está em análise no diretório do WordPress.org como **Facilo Checkout Fácil Brasil**. Quando for aprovado, as atualizações chegam sozinhas pelo painel. Até lá, as novas versões saem como [release no GitHub](https://github.com/Facilo-es/checkout-facil-brasil/releases). Baixe o novo zip e envie do mesmo jeito, e o WordPress oferece substituir a versão instalada.
+**Atualizações:** o plugin está no [diretório do WordPress.org](https://wordpress.org/plugins/facilo-checkout-facil-brasil/) como **Facilo Checkout Fácil Brasil**, então as atualizações chegam sozinhas pelo painel.
 
 ## Checkout Fácil Brasil Pro: menos digitação, mais pedidos fechados
 
@@ -95,7 +94,7 @@ A [Facilo](https://facilo.es), um pequeno estúdio na Andaluzia, Espanha, com aj
 
 No emite facturas (NF-e) ni calcula impuestos: recoge y valida los datos que ya leen tus plugins de NF-e y de pago. El plugin y sus pantallas están en portugués de Brasil, y también en español.
 
-**[Descargar checkout-facil-brasil.zip](https://github.com/Facilo-es/checkout-facil-brasil/releases/latest/download/checkout-facil-brasil.zip)** (última versión). Gratis, sin prueba y sin nada bloqueado. Las capturas de arriba muestran el checkout de bloques con CPF y con CNPJ alfanumérico, el checkout clásico, el pedido en el panel y la configuración en tres pasos.
+**[Instalar desde WordPress.org](https://wordpress.org/plugins/facilo-checkout-facil-brasil/)** (última versión). Gratis, sin prueba y sin nada bloqueado. Las capturas de arriba muestran el checkout de bloques con CPF y con CNPJ alfanumérico, el checkout clásico, el pedido en el panel y la configuración en tres pasos.
 
 ### Lo que gana tu tienda
 
@@ -107,11 +106,10 @@ No emite facturas (NF-e) ni calcula impuestos: recoge y valida los datos que ya 
 
 ### Descargar e instalar
 
-1. Descarga **[checkout-facil-brasil.zip](https://github.com/Facilo-es/checkout-facil-brasil/releases/latest/download/checkout-facil-brasil.zip)**.
-2. En WordPress, ve a **Plugins → Añadir nuevo → Subir plugin**, elige el zip y actívalo. WooCommerce debe estar activo.
-3. Abre **WooCommerce → Checkout Fácil Brasil**, sigue los tres pasos y haz un pedido de prueba.
+1. En WordPress, ve a **Plugins → Añadir nuevo**, busca **Facilo Checkout Fácil Brasil**, pulsa **Instalar ahora** y luego **Activar**. WooCommerce debe estar activo. (O descarga el [zip de WordPress.org](https://downloads.wordpress.org/plugin/facilo-checkout-facil-brasil.zip) y súbelo en **Plugins → Añadir nuevo → Subir plugin**.)
+2. Abre **WooCommerce → Checkout Fácil Brasil**, sigue los tres pasos y haz un pedido de prueba.
 
-El plugin está en revisión en el directorio de WordPress.org como **Facilo Checkout Fácil Brasil**; cuando se apruebe, las actualizaciones llegarán solas. Hasta entonces, las nuevas versiones salen como [release en GitHub](https://github.com/Facilo-es/checkout-facil-brasil/releases). Descarga el zip nuevo y súbelo igual.
+El plugin está en el [directorio de WordPress.org](https://wordpress.org/plugins/facilo-checkout-facil-brasil/) como **Facilo Checkout Fácil Brasil**, así que las actualizaciones llegan solas desde el panel.
 
 ### Checkout Fácil Brasil Pro
 
