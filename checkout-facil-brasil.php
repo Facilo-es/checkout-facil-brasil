@@ -49,15 +49,6 @@ add_action(
 	}
 );
 
-add_action(
-	'init',
-	function () {
-		// phpcs:ignore PluginCheck.CodeAnalysis.DiscouragedFunctions.load_plugin_textdomainFound -- Ships pt_BR and es_ES until translate.wordpress.org has them; WordPress's own language packs still load first.
-		load_plugin_textdomain( 'facilo-checkout-facil-brasil', false, dirname( plugin_basename( CFBR_FILE ) ) . '/languages' );
-	},
-	-1
-);
-
 register_activation_hook( __FILE__, array( 'CFBR_Plugin', 'activate' ) );
 
 add_action( 'plugins_loaded', array( 'CFBR_Plugin', 'instance' ), 20 );
